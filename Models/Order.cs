@@ -1,4 +1,4 @@
-﻿namespace LINQ.Models
+namespace LINQ.Models
 {
     public class Order
     {
@@ -7,4 +7,4 @@
         public decimal Total { get; set; }
         public override string ToString() => $"{OrderID}: {OrderDate:d} for {Total:C2}";
     }
- }
+}
