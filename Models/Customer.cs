@@ -1,4 +1,4 @@
-﻿namespace LINQ.Models
+namespace LINQ.Models
 {
     public class Customer
     {
@@ -15,4 +15,4 @@
     }
 
 
- }
+}
